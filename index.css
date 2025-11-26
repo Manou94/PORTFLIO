@@ -1,0 +1,199 @@
+body{
+    background-color: rgb(231, 233, 237);
+}
+h1{
+    color: white;
+}
+
+header{
+    display:flex ;
+}
+
+header{
+    justify-content: space-between ;
+    background-color: rgb(15, 14, 68);
+    align-items: center;
+      padding: 30px 50px;
+    }
+
+ul{
+    display:flex; gap: 25px; 
+    list-style-type: none ;
+}
+
+*{
+    margin: 0;
+}
+
+a{
+ text-decoration: none ;
+  color: white;}
+
+nav{
+    display: flex; 
+    gap: 10px;
+    align-items: center;
+}
+
+button{
+    background-color: white; 
+    color: rgb(20, 12, 246); 
+    border: none;border-radius: 10px; 
+    padding: 10px 15px; cursor: pointer; 
+    font-weight: bold;
+}
+
+section {
+    display: flex; 
+    gap: 10px; 
+    margin-top: 20px;
+    justify-content: space-between; 
+    padding: 10px;
+}
+
+.emma{
+    color: rgb(20, 12, 246);
+    font-size: '100px'; 
+    font-weight: 200px;
+}
+
+.paragros{
+    font-size: 20px;
+}
+
+.gros{
+    font-size: 50px; 
+    font-weight: bold ;
+}
+
+.color{
+    background-color: rgb(28, 28, 77);
+     color: white;
+    }
+/* separation Image et text */
+.description, .image{
+    flex: 1; justify-content: center; text-align: start; padding: 20px;
+}
+
+.description{
+padding-left: 100px;
+padding-bottom: 100px;
+padding-right: 100px;
+padding-top: 50px;
+}
+img{
+    object-fit: cover;
+    border-radius: 50px
+   ;
+}   
+
+h4{
+    text-align: center; font-size: 30px; color: blue;
+}
+p{text-align: center;
+}
+/* centrer ma section a propos */
+.apropos{
+    margin-top: 50px;
+    background-color: #dfecf0f9; 
+    padding: 50px; 
+    border-radius: 50px; ;
+}
+.p2{
+    margin-top: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.skill{margin: 20px;
+    padding: 20px;
+    border: 2px solid rgb(200, 200, 200);
+    border-radius: 20px;
+    width: 200px;
+    text-align: center;;
+}
+.skills{display: flex; margin-top: 30px; 
+}
+
+h3{margin-top: 50px; text-align: center;font-size: 50px;}
+
+.oo{display: flex; margin-top: 30px; justify-content: center; gap: 200px}
+
+.g{font-size: 50px; color: blue; font-weight: bold;}
+
+.gg{font-size: 25px;}
+
+.compétences{background-color: rgb(36, 9, 87); justify-content: center; color: aliceblue;}
+
+/* Conteneur principal */
+.vv {
+  background-color: #f4f8fb;
+  padding: 40px 30px;
+  max-width: 800px;
+  margin: 40px auto;
+  border-radius: 10px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre principal */
+.vv h5 {
+  font-size: 28px;
+  text-align: center;
+  color: #007acc;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Chaque bloc de service */
+.vv> div {
+  background-color: #fff;
+  margin-bottom: 20px;
+  padding: 20px 15px;
+  border-left: 5px solid #007acc;
+  border-radius: 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vv> div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Titre de catégorie */
+.vv span {
+  display: block;
+  font-weight: bold;
+  font-size: 18px;
+  color: #007acc;
+  margin-bottom: 8px;
+}
+
+/* Texte descriptif */
+.vv> div {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Section Contact */
+h6 {
+  font-size: 70px;
+  color: #201c1c;
+}
+
+
+form{
+    flex-direction: column; 
+    display: flex;
+     width: 400px;
+    margin: 20px; 
+    padding: 20px;
+}
+
+input{margin: 20px; 
+    padding: 20px;
+}
+ 
+
